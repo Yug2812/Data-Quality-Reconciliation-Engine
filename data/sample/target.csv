@@ -1,0 +1,5 @@
+transaction_id,customer_id,amount,status
+101,C001,500.00,completed
+102,C002,755.00,completed
+103,C003,300.00,pending
+105,C005,600.00,completed

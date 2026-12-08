@@ -1,0 +1,21 @@
+project:
+  name: Data Quality and Reconciliation Engine
+  version: 0.1.0
+
+data:
+  source_directory: data/raw/
+  processed_directory: data/processed/
+
+validation:
+  check_missing_values: true
+  check_duplicates: true
+  check_data_types: true
+
+reconciliation:
+  primary_key: transaction_id
+  amount_column: amount
+  amount_tolerance: 0.01
+
+reporting:
+  output_directory: reports/
+  format: json
